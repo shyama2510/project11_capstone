@@ -1,6 +1,6 @@
 resource "aws_s3_bucket" "my_project_bucket" {
 
-  bucket = "my-unique-infra-project-11-bucket" # Must be globally unique
+  bucket = "my-unique-infra-project-11-bucket"
 
 
 
@@ -9,6 +9,8 @@ resource "aws_s3_bucket" "my_project_bucket" {
     Name        = "Main Bucket"
 
     Environment = "Dev"
+
+    Project     = "Infra-Changes-Demo"
 
   }
 
